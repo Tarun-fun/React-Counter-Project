@@ -7,8 +7,8 @@ function Counter(){
     return(
         <>
             <p>nice: {count}</p>
-            <button onClick = {handleChange}>INCREASE</button>
-            <button onClick = {() => setCount(count - 1)}>DECREASE</button>
+            <button onClick = {handleChange}>increase</button>
+            <button onClick = {() => setCount(count - 1)}>decrease</button>
         </>
     )
 } 
